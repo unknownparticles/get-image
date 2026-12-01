@@ -1,0 +1,17 @@
+{
+  "name": "get-image",
+  "version": "1.0.0",
+  "description": "Lightweight, zero-dependency AI image generator supporting standalone use and sub2api iframe embedding.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node --test tests/*.test.js",
+    "check": "node --check server.js && node --check src/*.js && node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}
