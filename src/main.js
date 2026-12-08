@@ -1,4 +1,5 @@
 import {
+  DEFAULT_API_CONFIG,
   FORMAT_OPTIONS,
   MAX_BATCH_COUNT,
   MAX_REFERENCE_FILE_BYTES,
@@ -286,7 +287,7 @@ function formatBytes(bytes) {
       apiKeyInput.type = 'password';
       if (toggleKeyBtn) toggleKeyBtn.textContent = '显示';
       protocolSelect.value = apiSettings.protocolMode || 'auto';
-      responsesModelInput.value = apiSettings.responsesModel || 'gpt-4.1';
+      responsesModelInput.value = apiSettings.responsesModel || DEFAULT_API_CONFIG.responsesModel;
       rememberCheckbox.checked = Boolean(apiSettings.rememberKey);
 
       apiModal.hidden = false;
@@ -333,7 +334,7 @@ function formatBytes(bytes) {
         baseURL: rawUrl,
         apiKey: apiKeyInput.value.trim(),
         protocolMode: protocolSelect.value,
-        responsesModel: responsesModelInput.value.trim() || 'gpt-4.1',
+        responsesModel: responsesModelInput.value.trim() || DEFAULT_API_CONFIG.responsesModel,
         rememberKey: rememberCheckbox.checked
       });
       refreshApiKeySelectOptions();

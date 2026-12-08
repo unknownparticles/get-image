@@ -100,6 +100,7 @@ test('textToImage falls back from Responses API 503 to Images API with backgroun
   assert.equal(result.imageB64, 'FALLBACK_OK');
   assert.equal(requests.length, 2);
   assert.equal(requests[0].url, 'https://api.example.com/v1/responses');
+  assert.equal(requests[0].body.model, 'gpt-6.2-sol');
   assert.equal(requests[0].body.tools[0].background, 'transparent');
   assert.equal(requests[1].url, 'https://api.example.com/v1/images/generations');
   assert.equal(requests[1].body.background, 'transparent');

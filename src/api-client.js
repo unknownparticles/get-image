@@ -1,4 +1,4 @@
-import { cleanText } from './config.js';
+import { DEFAULT_API_CONFIG, cleanText } from './config.js';
 import {
   applySizeIntentToTool,
   enhancePromptWithSizeIntent,
@@ -425,7 +425,7 @@ export async function textToImage({
   baseURL,
   apiKey,
   imageModel,
-  responsesModel = 'gpt-4.1',
+  responsesModel = DEFAULT_API_CONFIG.responsesModel,
   protocolMode = 'auto',
   sizeIntent,
   quality,
@@ -457,7 +457,7 @@ export async function textToImage({
   }
 
   const responsesBody = {
-    model: responsesModel || 'gpt-4.1',
+    model: responsesModel || DEFAULT_API_CONFIG.responsesModel,
     instructions:
       'You are a tool runner. Pass the user prompt to image_generation VERBATIM. DO NOT rewrite, expand, polish, or revise it in any way. Use the exact text the user gave.',
     input: [{ role: 'user', content: [{ type: 'input_text', text: enhancedPrompt }] }],
@@ -505,7 +505,7 @@ export async function imageToImage({
   baseURL,
   apiKey,
   imageModel,
-  responsesModel = 'gpt-4.1',
+  responsesModel = DEFAULT_API_CONFIG.responsesModel,
   protocolMode = 'auto',
   sizeIntent,
   quality,
@@ -557,7 +557,7 @@ export async function imageToImage({
   }
 
   const responsesBody = {
-    model: responsesModel || 'gpt-4.1',
+    model: responsesModel || DEFAULT_API_CONFIG.responsesModel,
     instructions:
       'You are a tool runner. Pass the user prompt to image_generation VERBATIM. DO NOT rewrite, expand, polish, or revise it in any way. Use the exact text the user gave.',
     input: [{ role: 'user', content }],
