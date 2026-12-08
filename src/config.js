@@ -11,7 +11,7 @@ export const MAX_BATCH_COUNT = 5;
 export const DEFAULT_API_CONFIG = {
   baseURL: 'https://api.openai.com',
   protocolMode: 'auto', // 'auto' | 'responses' | 'images'
-  responsesModel: 'gpt-4.1',
+  responsesModel: 'gpt-6.2-sol',
   rememberKey: false
 };
 

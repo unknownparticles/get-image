@@ -63,7 +63,7 @@ test('API settings respect rememberKey flag across local/session storage', () =>
       baseURL: 'https://relay.example.com/',
       apiKey: 'sk-session-only',
       protocolMode: 'images',
-      responsesModel: 'gpt-4.1',
+      responsesModel: 'gpt-6.2-sol',
       rememberKey: false
     },
     local,

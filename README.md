@@ -61,7 +61,7 @@ npx http-server -p 8080
      - `自动`（默认）：优先调用 `/v1/responses` 流式工具接口，遇到 `404/405/501/503` 或不支持时自动回退至 `/v1/images/generations` 或 `/v1/images/edits`。
      - `仅 Images API`：直接调用 `/v1/images/generations` 与 `/v1/images/edits`。
      - `仅 Responses API`：仅调用 `/v1/responses`。
-   - **Responses 调度模型**：默认为 `gpt-4.1`，可根据中转服务支持情况调整。
+   - **Responses 调度模型**：默认为 `gpt-6.2-sol`，可根据中转服务支持情况调整。
 
 ### 2. 嵌入 sub2api（iframe 模式）
 
